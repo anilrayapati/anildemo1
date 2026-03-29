@@ -1,3 +1,2 @@
 # anildemo1
-Using clone and Push commands
-Clone is done 
+Stored in lOcal laptop cloning to Central Repository 
